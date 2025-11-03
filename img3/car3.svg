@@ -1,0 +1,49 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cute yellow taxi - no background -->
+  
+  <!-- Car body -->
+  <rect x="90" y="150" width="220" height="60" rx="20" fill="#FFD700"/>
+  <ellipse cx="200" cy="185" rx="120" ry="50" fill="#FFD700"/>
+  
+  <!-- Roof -->
+  <rect x="130" y="125" width="140" height="50" rx="15" fill="#FFA500"/>
+  
+  <!-- Taxi sign -->
+  <rect x="170" y="110" width="60" height="20" rx="5" fill="#000000"/>
+  <text x="200" y="123" font-family="Arial" font-size="12" font-weight="bold" fill="#FFFF00" text-anchor="middle">TAXI</text>
+  
+  <!-- Windows -->
+  <rect x="140" y="135" width="50" height="35" rx="10" fill="#ADD8E6"/>
+  <rect x="210" y="135" width="50" height="35" rx="10" fill="#ADD8E6"/>
+  <circle cx="155" cy="145" r="7" fill="white" opacity="0.6"/>
+  <circle cx="225" cy="145" r="7" fill="white" opacity="0.6"/>
+  
+  <!-- Checkered pattern on side -->
+  <rect x="95" y="170" width="15" height="15" fill="#000000"/>
+  <rect x="110" y="185" width="15" height="15" fill="#000000"/>
+  <rect x="95" y="200" width="15" height="15" fill="#000000"/>
+  
+  <!-- Wheels -->
+  <circle cx="135" cy="210" r="32" fill="#1C1C1C"/>
+  <circle cx="135" cy="210" r="22" fill="#4A4A4A"/>
+  <circle cx="135" cy="210" r="10" fill="#A9A9A9"/>
+  <circle cx="265" cy="210" r="32" fill="#1C1C1C"/>
+  <circle cx="265" cy="210" r="22" fill="#4A4A4A"/>
+  <circle cx="265" cy="210" r="10" fill="#A9A9A9"/>
+  
+  <!-- Headlights and details -->
+  <circle cx="295" cy="175" r="9" fill="#FFF8DC"/>
+  <circle cx="105" cy="175" r="9" fill="#FF6347"/>
+  
+  <!-- Door handle -->
+  <rect x="190" y="185" width="20" height="5" rx="2" fill="#B8860B"/>
+  
+  <!-- Happy face -->
+  <circle cx="180" cy="180" r="4" fill="#000000"/>
+  <circle cx="220" cy="180" r="4" fill="#000000"/>
+  <path d="M 170 190 Q 200 200 230 190" stroke="#FF6347" stroke-width="2" fill="none"/>
+  
+  <!-- Mirror -->
+  <rect x="75" y="155" width="8" height="15" rx="2" fill="#696969"/>
+  <rect x="317" y="155" width="8" height="15" rx="2" fill="#696969"/>
+</svg>

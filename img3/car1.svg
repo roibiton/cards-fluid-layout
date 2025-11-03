@@ -1,0 +1,38 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cute red race car - no background -->
+  
+  <!-- Car body -->
+  <ellipse cx="200" cy="180" rx="120" ry="60" fill="#FF4444"/>
+  <rect x="80" y="150" width="240" height="60" rx="30" fill="#FF4444"/>
+  
+  <!-- Roof -->
+  <ellipse cx="200" cy="150" rx="80" ry="40" fill="#FF6666"/>
+  
+  <!-- Windows with shine -->
+  <ellipse cx="160" cy="150" rx="35" ry="25" fill="#E0F7FF"/>
+  <ellipse cx="240" cy="150" rx="35" ry="25" fill="#E0F7FF"/>
+  <circle cx="150" cy="145" r="8" fill="white" opacity="0.7"/>
+  <circle cx="230" cy="145" r="8" fill="white" opacity="0.7"/>
+  
+  <!-- Wheels -->
+  <circle cx="130" cy="210" r="35" fill="#333333"/>
+  <circle cx="130" cy="210" r="25" fill="#666666"/>
+  <circle cx="130" cy="210" r="10" fill="#CCCCCC"/>
+  <circle cx="270" cy="210" r="35" fill="#333333"/>
+  <circle cx="270" cy="210" r="25" fill="#666666"/>
+  <circle cx="270" cy="210" r="10" fill="#CCCCCC"/>
+  
+  <!-- Headlights -->
+  <circle cx="300" cy="170" r="10" fill="#FFFF99"/>
+  <circle cx="100" cy="170" r="10" fill="#FFFF99"/>
+  
+  <!-- Smile -->
+  <path d="M 170 185 Q 200 200 230 185" stroke="#990000" stroke-width="3" fill="none"/>
+  
+  <!-- Eyes -->
+  <circle cx="180" cy="165" r="5" fill="#000000"/>
+  <circle cx="220" cy="165" r="5" fill="#000000"/>
+  
+  <!-- Racing stripe -->
+  <ellipse cx="200" cy="160" rx="100" ry="8" fill="#FFFFFF" opacity="0.6"/>
+</svg>
